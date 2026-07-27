@@ -1,0 +1,1 @@
+Multi-objective optimization of inference placement using latency, energy and carbon-aware costs.

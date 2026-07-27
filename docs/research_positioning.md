@@ -1,0 +1,1 @@
+Demonstrates heterogeneous AI infrastructure optimization, sustainable computing, and reproducible systems research.
